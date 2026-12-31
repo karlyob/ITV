@@ -92,7 +92,7 @@ demo_match_mode: contains
 
 # ========== 合并 ==========
 
-max_sources_per_channel: 5
+max_sources_per_channel: 1
 
 
 
