@@ -6,7 +6,7 @@
 1. 从 config.epg_sources 拉 XMLTV（.xml 或 .xml.gz），按顺序尝试，取第一个能用的大源；
 2. 用 <channel> 的 id / display-name 反查我们自己的标准台名（CCTV-1、湖南卫视…），
    建立「标准台名 → tvg-id」映射，供 m3u 写 tvg-id 用；
-3. 只保留我们列表里有的频道、未来 N 小时的节目，写成精简 XMLTV → output/tv.xml.gz。
+3. 只保留我们列表里有的频道、未来 N 小时的节目，写成精简 XMLTV → output/tv.xml.gz（同时写一份未压缩的 output/tv.xml，播放器优先用 .xml）。
 
 全程同步、失败只降级不抛错：EPG 挂了不能影响出包。
 """
@@ -161,24 +161,33 @@ def _read_programmes(xml_bytes: bytes, wanted_ids: set, t_from: datetime,
 
 def _write_epg(path: Path, decls: List[Tuple[str, List[str]]],
                programmes: List[Tuple[str, str, str, str, str]]) -> None:
+    """写 tv.xml.gz 的同时写一份未压缩的 tv.xml（同目录同名）。
+
+    GitHub Pages 对 .gz 只按 application/gzip 原样下发、不带 Content-Encoding，
+    且部分播放器（如影视仓）只认 .xml，所以播放列表头的 x-tvg-url 指向 .xml。
+    """
     path.parent.mkdir(parents=True, exist_ok=True)
+    buf = ['<?xml version="1.0" encoding="UTF-8"?>\n',
+           '<!DOCTYPE tv SYSTEM "xmltv.dtd">\n',
+           '<tv generator-info-name="ITV-EPG">\n']
+    for cid, names in decls:
+        buf.append(f'  <channel id="{_escape(cid)}">\n')
+        for n in names:
+            buf.append(f"    <display-name>{_escape(n)}</display-name>\n")
+        buf.append("  </channel>\n")
+    for cid, start, stop, title, desc in programmes:
+        stop_attr = f' stop="{_escape(stop)}"' if stop else ""
+        buf.append(f'  <programme start="{_escape(start)}"{stop_attr} channel="{_escape(cid)}">\n')
+        buf.append(f"    <title lang=\"zh\">{_escape(title)}</title>\n")
+        if desc:
+            buf.append(f"    <desc lang=\"zh\">{_escape(desc[:400])}</desc>\n")
+        buf.append("  </programme>\n")
+    buf.append("</tv>\n")
+    text = "".join(buf)
     with gzip.open(path, "wt", encoding="utf-8", compresslevel=6) as f:
-        f.write('<?xml version="1.0" encoding="UTF-8"?>\n')
-        f.write('<!DOCTYPE tv SYSTEM "xmltv.dtd">\n')
-        f.write('<tv generator-info-name="ITV-EPG">\n')
-        for cid, names in decls:
-            f.write(f'  <channel id="{_escape(cid)}">\n')
-            for n in names:
-                f.write(f"    <display-name>{_escape(n)}</display-name>\n")
-            f.write("  </channel>\n")
-        for cid, start, stop, title, desc in programmes:
-            stop_attr = f' stop="{_escape(stop)}"' if stop else ""
-            f.write(f'  <programme start="{_escape(start)}"{stop_attr} channel="{_escape(cid)}">\n')
-            f.write(f"    <title lang=\"zh\">{_escape(title)}</title>\n")
-            if desc:
-                f.write(f"    <desc lang=\"zh\">{_escape(desc[:400])}</desc>\n")
-            f.write("  </programme>\n")
-        f.write("</tv>\n")
+        f.write(text)
+    if path.suffix == ".gz":
+        path.with_suffix("").write_text(text, encoding="utf-8")  # tv.xml.gz -> tv.xml
 
 
 def site_base_url() -> str:
@@ -199,7 +208,7 @@ def site_base_url() -> str:
 
 def build_epg(channel_names: List[str], output_dir: Path) -> Dict[str, str]:
     """
-    生成 output/tv.xml.gz，返回 {标准台名: tvg-id}。
+    生成 output/tv.xml.gz + output/tv.xml，返回 {标准台名: tvg-id}。
     没开 EPG / 所有源都失败时返回空 dict，调用方按「无节目单」继续。
     """
     if not config.get("epg_enable", True):

@@ -214,7 +214,7 @@ fixed_optimization_threshold: 200
 
 # ========== 节目单 EPG ==========
 # 从公共 XMLTV 源聚合，只保留本列表里有的台、未来 48 小时的节目，
-# 生成 output/tv.xml.gz，并在 tv.m3u 头写 x-tvg-url，播放器订阅后就有节目单。
+# 生成 output/tv.xml(.gz)，并在 tv.m3u 头写绝对地址的 x-tvg-url，播放器订阅后就有节目单。
 # 源按顺序尝试，第一个能用的就用；全部失败只记日志，不影响出包。
 epg_enable: true
 epg_sources:
@@ -224,7 +224,7 @@ epg_sources:
 epg_hours: 48                # 只保留未来多少小时的节目
 epg_timeout: 90              # 单源下载超时（秒）
 epg_reuse_minutes: 30        # 同一次运行里重复调用时直接复用，不重复下载
-epg_url_base: ""             # 留空自动按仓库 CNAME 推导；自建静态服务可填站点根地址
+epg_url_base: "https://karlyob.github.io/ITV/output"   # 站点根地址（GitHub Pages 项目页）；填了才会写出绝对 x-tvg-url，留空则退化为相对路径
 
 # ========== 结果通知 ==========
 # 一轮跑完推一条摘要（台数 / 央视卫视覆盖缺口 / 较上轮变化 / 耗时）。

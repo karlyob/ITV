@@ -259,7 +259,7 @@ class Generator:
                             if cid:
                                 ch["tvg_id"] = cid
                     base = site_base_url()
-                    self.tvg_url = f"{base}/tv.xml.gz" if base else "tv.xml.gz"
+                    self.tvg_url = f"{base}/tv.xml" if base else "tv.xml"
             except Exception as e:
                 logger.warning(f"节目单生成失败（不影响列表）: {e}")
         self._generate_m3u(categorized, output_dir / "tv.m3u")
