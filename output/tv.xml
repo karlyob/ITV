@@ -145,18 +145,6 @@
   <channel id="1864">
     <display-name>CCTV16</display-name>
   </channel>
-  <programme start="20270102020200 +0800" stop="20270102023400 +0800" channel="1">
-    <title lang="zh">晚间新闻</title>
-  </programme>
-  <programme start="20270102023400 +0800" stop="20270102023915 +0800" channel="1">
-    <title lang="zh">舆图记-鱼鳞图册-塘</title>
-  </programme>
-  <programme start="20270102023915 +0800" stop="20270102024500 +0800" channel="1">
-    <title lang="zh">非遗里的中国-MV</title>
-  </programme>
-  <programme start="20270102024500 +0800" stop="20270102042000 +0800" channel="1">
-    <title lang="zh">山水间的家（第五季）-6</title>
-  </programme>
   <programme start="20270102042000 +0800" stop="20270102045230 +0800" channel="1">
     <title lang="zh">本草流芳-黄连</title>
   </programme>
@@ -237,15 +225,6 @@
   </programme>
   <programme start="20270102234230 +0800" stop="20270102235900 +0800" channel="1">
     <title lang="zh">周末一起看电影-10</title>
-  </programme>
-  <programme start="20270102015530 +0800" stop="20270102022530 +0800" channel="11">
-    <title lang="zh">实验现场-2027-1</title>
-  </programme>
-  <programme start="20270102022530 +0800" stop="20270102025530 +0800" channel="11">
-    <title lang="zh">透视新科技-2027-6</title>
-  </programme>
-  <programme start="20270102025530 +0800" stop="20270102060000 +0800" channel="11">
-    <title lang="zh">再见</title>
   </programme>
   <programme start="20270102060000 +0800" stop="20270102061000 +0800" channel="11">
     <title lang="zh">读书-2027-54</title>
@@ -328,9 +307,6 @@
   <programme start="20270102233330 +0800" stop="20270102235900 +0800" channel="11">
     <title lang="zh">2027大千世界-2</title>
   </programme>
-  <programme start="20270102012730 +0800" stop="20270102060630 +0800" channel="12">
-    <title lang="zh">再见</title>
-  </programme>
   <programme start="20270102060630 +0800" stop="20270102071935 +0800" channel="12">
     <title lang="zh">青春戏苑-2026-319 评剧《花为媒》选场（二）</title>
   </programme>
@@ -381,12 +357,6 @@
   </programme>
   <programme start="20270102233330 +0800" stop="20270102235900 +0800" channel="12">
     <title lang="zh">雪迷宫12/31</title>
-  </programme>
-  <programme start="20270102014300 +0800" stop="20270102021400 +0800" channel="13">
-    <title lang="zh">剧懂人心-2027-1</title>
-  </programme>
-  <programme start="20270102021400 +0800" stop="20270102060000 +0800" channel="13">
-    <title lang="zh">再见</title>
   </programme>
   <programme start="20270102060000 +0800" stop="20270102063300 +0800" channel="13">
     <title lang="zh">法律讲堂-2027-1</title>
@@ -471,18 +441,6 @@
   </programme>
   <programme start="20270102231600 +0800" stop="20270102235900 +0800" channel="13">
     <title lang="zh">普法剧场2027-2</title>
-  </programme>
-  <programme start="20270102013700 +0800" stop="20270102020000 +0800" channel="14">
-    <title lang="zh">法治在线</title>
-  </programme>
-  <programme start="20270102020000 +0800" stop="20270102023130 +0800" channel="14">
-    <title lang="zh">新闻直播间</title>
-  </programme>
-  <programme start="20270102023130 +0800" stop="20270102030000 +0800" channel="14">
-    <title lang="zh">新闻年鉴•世界2026-1</title>
-  </programme>
-  <programme start="20270102030000 +0800" stop="20270102033000 +0800" channel="14">
-    <title lang="zh">新闻年鉴•世界2026-2</title>
   </programme>
   <programme start="20270102033000 +0800" stop="20270102040000 +0800" channel="14">
     <title lang="zh">新闻年鉴•世界2026-3</title>
@@ -658,12 +616,6 @@
   <programme start="20270102230730 +0800" stop="20270102235900 +0800" channel="16">
     <title lang="zh">精彩音乐汇-2026-569</title>
   </programme>
-  <programme start="20270102013000 +0800" stop="20270102023000 +0800" channel="1864">
-    <title lang="zh">实况录像（奥林匹克）-2026年世界举重锦标赛 3</title>
-  </programme>
-  <programme start="20270102023000 +0800" stop="20270102040000 +0800" channel="1864">
-    <title lang="zh">实况录像（奥林匹克）-2026年ATP年终总决赛 决赛</title>
-  </programme>
   <programme start="20270102040000 +0800" stop="20270102053000 +0800" channel="1864">
     <title lang="zh">实况录像（奥林匹克）-2026/2027赛季中国男子篮球职业联赛第16轮 浙江稠州金租—山西汾酒</title>
   </programme>
@@ -805,21 +757,6 @@
   <programme start="20270102232500 +0800" stop="20270102235900 +0800" channel="17">
     <title lang="zh">田野欢歌-2025-60</title>
   </programme>
-  <programme start="20270102014540 +0800" stop="20270102022840 +0800" channel="2">
-    <title lang="zh">对话-2026-50</title>
-  </programme>
-  <programme start="20270102022840 +0800" stop="20270102023140 +0800" channel="2">
-    <title lang="zh">大河之洲1-3分版</title>
-  </programme>
-  <programme start="20270102023140 +0800" stop="20270102030140 +0800" channel="2">
-    <title lang="zh">精品财经纪录-又见三星堆1</title>
-  </programme>
-  <programme start="20270102030140 +0800" stop="20270102032340 +0800" channel="2">
-    <title lang="zh">2026精品财经纪录-中国民居第三季-4</title>
-  </programme>
-  <programme start="20270102032340 +0800" stop="20270102034840 +0800" channel="2">
-    <title lang="zh">精品财经纪录-青海我们的国家公园第二季2</title>
-  </programme>
   <programme start="20270102034840 +0800" stop="20270102043240 +0800" channel="2">
     <title lang="zh">中国经济大讲堂-2026-50重播</title>
   </programme>
@@ -916,15 +853,6 @@
   <programme start="20270102231120 +0800" stop="20270102235900 +0800" channel="2">
     <title lang="zh">舆图探山河-12</title>
   </programme>
-  <programme start="20270102013915 +0800" stop="20270102022515 +0800" channel="3">
-    <title lang="zh">综艺喜乐汇-2027-2 即刻上场 2/24</title>
-  </programme>
-  <programme start="20270102022515 +0800" stop="20270102031230 +0800" channel="3">
-    <title lang="zh">综艺喜乐汇-2027-3 即刻上场 3/24</title>
-  </programme>
-  <programme start="20270102031230 +0800" stop="20270102040345 +0800" channel="3">
-    <title lang="zh">综艺喜乐汇-2026-515</title>
-  </programme>
   <programme start="20270102040345 +0800" stop="20270102050015 +0800" channel="3">
     <title lang="zh">综艺喜乐汇-2026-501</title>
   </programme>
@@ -981,21 +909,6 @@
   </programme>
   <programme start="20270102234755 +0800" stop="20270102235900 +0800" channel="3">
     <title lang="zh">综艺喜乐汇-2027-5 即刻上场 5/24</title>
-  </programme>
-  <programme start="20270102015300 +0800" stop="20270102020000 +0800" channel="4">
-    <title lang="zh">记住乡愁-片段展播-2024-16</title>
-  </programme>
-  <programme start="20270102020000 +0800" stop="20270102023400 +0800" channel="4">
-    <title lang="zh">新闻联播</title>
-  </programme>
-  <programme start="20270102023400 +0800" stop="20270102030200 +0800" channel="4">
-    <title lang="zh">鲁健访谈-2027-1</title>
-  </programme>
-  <programme start="20270102030200 +0800" stop="20270102031000 +0800" channel="4">
-    <title lang="zh">国家公园精彩片段-14</title>
-  </programme>
-  <programme start="20270102031000 +0800" stop="20270102040000 +0800" channel="4">
-    <title lang="zh">远方的家2027-1</title>
   </programme>
   <programme start="20270102040000 +0800" stop="20270102043000 +0800" channel="4">
     <title lang="zh">中国新闻</title>
@@ -1096,9 +1009,6 @@
   <programme start="20270102230430 +0800" stop="20270102235930 +0800" channel="4">
     <title lang="zh">健康中国-2026-52</title>
   </programme>
-  <programme start="20270102023000 +0800" stop="20270102035000 +0800" channel="5">
-    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第19轮  上海久事—新疆广汇能源</title>
-  </programme>
   <programme start="20270102035000 +0800" stop="20270102040000 +0800" channel="5">
     <title lang="zh">实况录像-荣耀十分-2026年世界泳联短池游泳锦标赛 中国队三金</title>
   </programme>
@@ -1159,9 +1069,6 @@
   <programme start="20270102215500 +0800" stop="20270102235900 +0800" channel="5">
     <title lang="zh">2026/2027意大利足球甲级联赛-第17轮 (佛罗伦萨—拉齐奥)</title>
   </programme>
-  <programme start="20270102023600 +0800" stop="20270102040000 +0800" channel="6">
-    <title lang="zh">国际足球赛场-26-27赛季英超联赛第15轮 利物浦—利兹联（4K）</title>
-  </programme>
   <programme start="20270102040000 +0800" stop="20270102053000 +0800" channel="6">
     <title lang="zh">实况录像-2026年中国网球公开赛 女单半决赛</title>
   </programme>
@@ -1216,12 +1123,6 @@
   <programme start="20270102225500 +0800" stop="20270102235900 +0800" channel="6">
     <title lang="zh">2026/2027英格兰足球超级联赛-第19轮（阿森纳—伊普斯威奇）</title>
   </programme>
-  <programme start="20270102013231 +0800" stop="20270102023612 +0800" channel="7">
-    <title lang="zh">流浪地球（下）</title>
-  </programme>
-  <programme start="20270102023612 +0800" stop="20270102041319 +0800" channel="7">
-    <title lang="zh">平凡英雄</title>
-  </programme>
   <programme start="20270102041319 +0800" stop="20270102041659 +0800" channel="7">
     <title lang="zh">不老奇事</title>
   </programme>
@@ -1275,9 +1176,6 @@
   </programme>
   <programme start="20270102230140 +0800" stop="20270102235900 +0800" channel="7">
     <title lang="zh">勇敢者游戏2：再战巅峰（下）</title>
-  </programme>
-  <programme start="20270102014615 +0800" stop="20270102060300 +0800" channel="8">
-    <title lang="zh">再见</title>
   </programme>
   <programme start="20270102060300 +0800" stop="20270102063330 +0800" channel="8">
     <title lang="zh">军事纪实-2027-1</title>
@@ -1359,15 +1257,6 @@
   </programme>
   <programme start="20270102232245 +0800" stop="20270102235900 +0800" channel="8">
     <title lang="zh">第二战场-2027-1</title>
-  </programme>
-  <programme start="20270102013700 +0800" stop="20270102022300 +0800" channel="9">
-    <title lang="zh">隐身的名字(23)</title>
-  </programme>
-  <programme start="20270102022300 +0800" stop="20270102030900 +0800" channel="9">
-    <title lang="zh">隐身的名字(24)</title>
-  </programme>
-  <programme start="20270102030900 +0800" stop="20270102035500 +0800" channel="9">
-    <title lang="zh">隐身的名字(25)</title>
   </programme>
   <programme start="20270102035500 +0800" stop="20270102040000 +0800" channel="9">
     <title lang="zh">隐身的名字(26)</title>
@@ -1474,15 +1363,6 @@
   <programme start="20270102235400 +0800" stop="20270103000000 +0800" channel="9">
     <title lang="zh">星推荐</title>
   </programme>
-  <programme start="20270102012700 +0800" stop="20270102022300 +0800" channel="10">
-    <title lang="zh">魅力万象2027-1</title>
-  </programme>
-  <programme start="20270102022300 +0800" stop="20270102025330 +0800" channel="10">
-    <title lang="zh">活力·源2027-1</title>
-  </programme>
-  <programme start="20270102025330 +0800" stop="20270102035400 +0800" channel="10">
-    <title lang="zh">特别呈现2027-1</title>
-  </programme>
   <programme start="20270102035400 +0800" stop="20270102041100 +0800" channel="10">
     <title lang="zh">9视频2027-1</title>
   </programme>
@@ -1551,12 +1431,6 @@
   </programme>
   <programme start="20270102232730 +0800" stop="20270102235900 +0800" channel="10">
     <title lang="zh">寰宇视野2027-2</title>
-  </programme>
-  <programme start="20270102013900 +0800" stop="20270102024800 +0800" channel="41">
-    <title lang="zh">中国正在说</title>
-  </programme>
-  <programme start="20270102024800 +0800" stop="20270102034100 +0800" channel="41">
-    <title lang="zh">原来是这样</title>
   </programme>
   <programme start="20270102034100 +0800" stop="20270102040000 +0800" channel="41">
     <title lang="zh">海好遇见你</title>
@@ -1629,15 +1503,6 @@
   </programme>
   <programme start="20270102232100 +0800" stop="20270103000000 +0800" channel="41">
     <title lang="zh">幸福草</title>
-  </programme>
-  <programme start="20270102014400 +0800" stop="20270102023100 +0800" channel="31">
-    <title lang="zh">翘楚(18)</title>
-  </programme>
-  <programme start="20270102023100 +0800" stop="20270102031300 +0800" channel="31">
-    <title lang="zh">翘楚(19)</title>
-  </programme>
-  <programme start="20270102031300 +0800" stop="20270102035800 +0800" channel="31">
-    <title lang="zh">翘楚(20)</title>
   </programme>
   <programme start="20270102035800 +0800" stop="20270102040000 +0800" channel="31">
     <title lang="zh">翘楚(21)</title>
@@ -1735,12 +1600,6 @@
   <programme start="20270102232600 +0800" stop="20270103000000 +0800" channel="31">
     <title lang="zh">我是刑警(11)</title>
   </programme>
-  <programme start="20270102014900 +0800" stop="20270102025400 +0800" channel="61">
-    <title lang="zh">人世间(16)</title>
-  </programme>
-  <programme start="20270102025400 +0800" stop="20270102040000 +0800" channel="61">
-    <title lang="zh">人世间(17)</title>
-  </programme>
   <programme start="20270102040000 +0800" stop="20270102042300 +0800" channel="61">
     <title lang="zh">叩问初心</title>
   </programme>
@@ -1836,9 +1695,6 @@
   </programme>
   <programme start="20270102231500 +0800" stop="20270103000000 +0800" channel="61">
     <title lang="zh">博物馆之夜(14)</title>
-  </programme>
-  <programme start="20270102032000 +0800" stop="20270102040000 +0800" channel="52">
-    <title lang="zh">冰锋</title>
   </programme>
   <programme start="20270102040000 +0800" stop="20270102041000 +0800" channel="52">
     <title lang="zh">冰锋</title>
@@ -1938,15 +1794,6 @@
   </programme>
   <programme start="20270102235600 +0800" stop="20270103000000 +0800" channel="52">
     <title lang="zh">生死连</title>
-  </programme>
-  <programme start="20270102012700 +0800" stop="20270102021500 +0800" channel="30">
-    <title lang="zh">紫禁城(9)</title>
-  </programme>
-  <programme start="20270102021500 +0800" stop="20270102030100 +0800" channel="30">
-    <title lang="zh">档案纯享版(195)</title>
-  </programme>
-  <programme start="20270102030100 +0800" stop="20270102034700 +0800" channel="30">
-    <title lang="zh">档案纯享版(196)</title>
   </programme>
   <programme start="20270102034700 +0800" stop="20270102040000 +0800" channel="30">
     <title lang="zh">风起洛阳(29)</title>
@@ -2061,12 +1908,6 @@
   </programme>
   <programme start="20270102235200 +0800" stop="20270103000000 +0800" channel="30">
     <title lang="zh">醒狮(4)</title>
-  </programme>
-  <programme start="20270102015100 +0800" stop="20270102030400 +0800" channel="51">
-    <title lang="zh">白天剧场</title>
-  </programme>
-  <programme start="20270102030400 +0800" stop="20270102034900 +0800" channel="51">
-    <title lang="zh">白天剧场</title>
   </programme>
   <programme start="20270102034900 +0800" stop="20270102040000 +0800" channel="51">
     <title lang="zh">白天剧场</title>
@@ -2251,9 +2092,6 @@
   <programme start="20270102232800 +0800" stop="20270103000000 +0800" channel="56">
     <title lang="zh">花开天下·国风跨年夜精编版(下)</title>
   </programme>
-  <programme start="20270102032000 +0800" stop="20270102040000 +0800" channel="39">
-    <title lang="zh">沉默的荣耀(5)</title>
-  </programme>
   <programme start="20270102040000 +0800" stop="20270102040700 +0800" channel="39">
     <title lang="zh">沉默的荣耀(5)</title>
   </programme>
@@ -2349,12 +2187,6 @@
   </programme>
   <programme start="20270102233000 +0800" stop="20270103000000 +0800" channel="39">
     <title lang="zh">六姊妹(31)</title>
-  </programme>
-  <programme start="20270102013900 +0800" stop="20270102022300 +0800" channel="53">
-    <title lang="zh">父辈的荣耀(10)</title>
-  </programme>
-  <programme start="20270102022300 +0800" stop="20270102035000 +0800" channel="53">
-    <title lang="zh">记住乡愁10</title>
   </programme>
   <programme start="20270102035000 +0800" stop="20270102042000 +0800" channel="53">
     <title lang="zh">家园4</title>
@@ -2467,12 +2299,6 @@
   <programme start="20270102232200 +0800" stop="20270103001000 +0800" channel="53">
     <title lang="zh">天下长河(18)</title>
   </programme>
-  <programme start="20270102024300 +0800" stop="20270102024900 +0800" channel="32">
-    <title lang="zh">无奋斗不青春(3)</title>
-  </programme>
-  <programme start="20270102024900 +0800" stop="20270102033400 +0800" channel="32">
-    <title lang="zh">胭脂(40)</title>
-  </programme>
   <programme start="20270102033400 +0800" stop="20270102040000 +0800" channel="32">
     <title lang="zh">胭脂(41)</title>
   </programme>
@@ -2578,9 +2404,6 @@
   <programme start="20270102235600 +0800" stop="20270103000000 +0800" channel="32">
     <title lang="zh">山北有大猫</title>
   </programme>
-  <programme start="20270102031000 +0800" stop="20270102040000 +0800" channel="38">
-    <title lang="zh">戏宇宙Ⅱ</title>
-  </programme>
   <programme start="20270102040000 +0800" stop="20270102042000 +0800" channel="38">
     <title lang="zh">戏宇宙Ⅱ</title>
   </programme>
@@ -2680,9 +2503,6 @@
   <programme start="20270102231800 +0800" stop="20270103000000 +0800" channel="38">
     <title lang="zh">小巷人家(17)</title>
   </programme>
-  <programme start="20270102020000 +0800" stop="20270102040000 +0800" channel="54">
-    <title lang="zh">经典电影</title>
-  </programme>
   <programme start="20270102040000 +0800" stop="20270102052000 +0800" channel="54">
     <title lang="zh">经典电影</title>
   </programme>
@@ -2733,12 +2553,6 @@
   </programme>
   <programme start="20270102221500 +0800" stop="20270103000000 +0800" channel="54">
     <title lang="zh">现场铁证</title>
-  </programme>
-  <programme start="20270102020600 +0800" stop="20270102030100 +0800" channel="33">
-    <title lang="zh">香港味道</title>
-  </programme>
-  <programme start="20270102030100 +0800" stop="20270102050100 +0800" channel="33">
-    <title lang="zh">风味人间</title>
   </programme>
   <programme start="20270102050100 +0800" stop="20270102054100 +0800" channel="33">
     <title lang="zh">江河日上(20)</title>
@@ -2835,12 +2649,6 @@
   </programme>
   <programme start="20270102234700 +0800" stop="20270103003700 +0800" channel="33">
     <title lang="zh">虎穴追踪</title>
-  </programme>
-  <programme start="20270102020000 +0800" stop="20270102030000 +0800" channel="70">
-    <title lang="zh">请欣赏康巴卫视精彩节目</title>
-  </programme>
-  <programme start="20270102030000 +0800" stop="20270102040000 +0800" channel="70">
-    <title lang="zh">请欣赏康巴卫视精彩节目</title>
   </programme>
   <programme start="20270102040000 +0800" stop="20270102050000 +0800" channel="70">
     <title lang="zh">请欣赏康巴卫视精彩节目</title>
@@ -2959,12 +2767,6 @@
   <programme start="20270102230000 +0800" stop="20270103010500 +0800" channel="63">
     <title lang="zh">晚间剧场</title>
   </programme>
-  <programme start="20270102020800 +0800" stop="20270102031900 +0800" channel="57">
-    <title lang="zh">五星耀中华Ⅲ</title>
-  </programme>
-  <programme start="20270102031900 +0800" stop="20270102040000 +0800" channel="57">
-    <title lang="zh">真实纪录</title>
-  </programme>
   <programme start="20270102040000 +0800" stop="20270102041200 +0800" channel="57">
     <title lang="zh">真实纪录</title>
   </programme>
@@ -3055,15 +2857,6 @@
   <programme start="20270102235300 +0800" stop="20270103000000 +0800" channel="57">
     <title lang="zh">新闻夜班车</title>
   </programme>
-  <programme start="20270102014800 +0800" stop="20270102023400 +0800" channel="29">
-    <title lang="zh">剧场</title>
-  </programme>
-  <programme start="20270102023400 +0800" stop="20270102031800 +0800" channel="29">
-    <title lang="zh">剧场</title>
-  </programme>
-  <programme start="20270102031800 +0800" stop="20270102034400 +0800" channel="29">
-    <title lang="zh">纪录片</title>
-  </programme>
   <programme start="20270102034400 +0800" stop="20270102040000 +0800" channel="29">
     <title lang="zh">纪录片</title>
   </programme>
@@ -3144,12 +2937,6 @@
   </programme>
   <programme start="20270102231800 +0800" stop="20270103000000 +0800" channel="29">
     <title lang="zh">剧场</title>
-  </programme>
-  <programme start="20270102014000 +0800" stop="20270102023900 +0800" channel="45">
-    <title lang="zh">梅花红桃(11)</title>
-  </programme>
-  <programme start="20270102023900 +0800" stop="20270102033400 +0800" channel="45">
-    <title lang="zh">梅花红桃(12)</title>
   </programme>
   <programme start="20270102033400 +0800" stop="20270102043100 +0800" channel="45">
     <title lang="zh">梅花红桃(13)</title>
@@ -3253,12 +3040,6 @@
   <programme start="20270102235900 +0800" stop="20270103002400 +0800" channel="45">
     <title lang="zh">运河风味(5)</title>
   </programme>
-  <programme start="20270102015000 +0800" stop="20270102023600 +0800" channel="47">
-    <title lang="zh">梨园春</title>
-  </programme>
-  <programme start="20270102023600 +0800" stop="20270102032600 +0800" channel="47">
-    <title lang="zh">午夜剧场</title>
-  </programme>
   <programme start="20270102032600 +0800" stop="20270102040000 +0800" channel="47">
     <title lang="zh">午夜剧场</title>
   </programme>
@@ -3348,12 +3129,6 @@
   </programme>
   <programme start="20270102232300 +0800" stop="20270103000000 +0800" channel="47">
     <title lang="zh">万象剧场</title>
-  </programme>
-  <programme start="20270102023500 +0800" stop="20270102030600 +0800" channel="28">
-    <title lang="zh">新闻深一度</title>
-  </programme>
-  <programme start="20270102030600 +0800" stop="20270102034700 +0800" channel="28">
-    <title lang="zh">剧场</title>
   </programme>
   <programme start="20270102034700 +0800" stop="20270102040000 +0800" channel="28">
     <title lang="zh">剧场</title>
@@ -3454,9 +3229,6 @@
   <programme start="20270102231100 +0800" stop="20270103000000 +0800" channel="28">
     <title lang="zh">周游记</title>
   </programme>
-  <programme start="20270102015700 +0800" stop="20270102041300 +0800" channel="21">
-    <title lang="zh">青春剧场:太平年(25)</title>
-  </programme>
   <programme start="20270102041300 +0800" stop="20270102050000 +0800" channel="21">
     <title lang="zh">今日海峡</title>
   </programme>
@@ -3534,18 +3306,6 @@
   </programme>
   <programme start="20270102231000 +0800" stop="20270103000000 +0800" channel="21">
     <title lang="zh">海峡剧场:老舅(24)</title>
-  </programme>
-  <programme start="20270102013800 +0800" stop="20270102015300 +0800" channel="34">
-    <title lang="zh">科创最前沿</title>
-  </programme>
-  <programme start="20270102015300 +0800" stop="20270102020400 +0800" channel="34">
-    <title lang="zh">湾区财经</title>
-  </programme>
-  <programme start="20270102020400 +0800" stop="20270102024900 +0800" channel="34">
-    <title lang="zh">直播港澳台</title>
-  </programme>
-  <programme start="20270102024900 +0800" stop="20270102033400 +0800" channel="34">
-    <title lang="zh">烽火英雄(19)</title>
   </programme>
   <programme start="20270102033400 +0800" stop="20270102040000 +0800" channel="34">
     <title lang="zh">烽火英雄(20)</title>
@@ -3655,12 +3415,6 @@
   <programme start="20270102235000 +0800" stop="20270103000000 +0800" channel="34">
     <title lang="zh">四海潮味</title>
   </programme>
-  <programme start="20270102014600 +0800" stop="20270102023900 +0800" channel="48">
-    <title lang="zh">激战</title>
-  </programme>
-  <programme start="20270102023900 +0800" stop="20270102034700 +0800" channel="48">
-    <title lang="zh">激战</title>
-  </programme>
   <programme start="20270102034700 +0800" stop="20270102040000 +0800" channel="48">
     <title lang="zh">百年巨匠科技篇</title>
   </programme>
@@ -3745,9 +3499,6 @@
   <programme start="20270102233000 +0800" stop="20270103000000 +0800" channel="48">
     <title lang="zh">激战</title>
   </programme>
-  <programme start="20270102013000 +0800" stop="20270102040000 +0800" channel="27">
-    <title lang="zh">新闻大求真</title>
-  </programme>
   <programme start="20270102040000 +0800" stop="20270102060000 +0800" channel="27">
     <title lang="zh">箴言书院</title>
   </programme>
@@ -3831,18 +3582,6 @@
   </programme>
   <programme start="20270102235000 +0800" stop="20270103000000 +0800" channel="27">
     <title lang="zh">先出发再说</title>
-  </programme>
-  <programme start="20270102012700 +0800" stop="20270102021400 +0800" channel="71">
-    <title lang="zh">狂飙(26)</title>
-  </programme>
-  <programme start="20270102021400 +0800" stop="20270102030000 +0800" channel="71">
-    <title lang="zh">狂飙(27)</title>
-  </programme>
-  <programme start="20270102030000 +0800" stop="20270102031400 +0800" channel="71">
-    <title lang="zh">在西藏</title>
-  </programme>
-  <programme start="20270102031400 +0800" stop="20270102033000 +0800" channel="71">
-    <title lang="zh">西藏新闻联播</title>
   </programme>
   <programme start="20270102033000 +0800" stop="20270102033500 +0800" channel="71">
     <title lang="zh">宣传片</title>
@@ -4017,9 +3756,6 @@
   </programme>
   <programme start="20270102232100 +0800" stop="20270103000000 +0800" channel="71">
     <title lang="zh">跨过鸭绿江(4)</title>
-  </programme>
-  <programme start="20270102021000 +0800" stop="20270102040000 +0800" channel="44">
-    <title lang="zh">有翡(38)</title>
   </programme>
   <programme start="20270102040000 +0800" stop="20270102053000 +0800" channel="44">
     <title lang="zh">有翡(38)</title>
@@ -4204,12 +3940,6 @@
   <programme start="20270102235200 +0800" stop="20270103000000 +0800" channel="36">
     <title lang="zh">欢乐点点</title>
   </programme>
-  <programme start="20270102015200 +0800" stop="20270102025700 +0800" channel="40">
-    <title lang="zh">加油!好少年</title>
-  </programme>
-  <programme start="20270102025700 +0800" stop="20270102040000 +0800" channel="40">
-    <title lang="zh">谢谢你来了</title>
-  </programme>
   <programme start="20270102040000 +0800" stop="20270102040400 +0800" channel="40">
     <title lang="zh">谢谢你来了</title>
   </programme>
@@ -4312,15 +4042,6 @@
   <programme start="20270102233000 +0800" stop="20270103000000 +0800" channel="40">
     <title lang="zh">锻刀之绝地重生(34)</title>
   </programme>
-  <programme start="20270102013700 +0800" stop="20270102021900 +0800" channel="55">
-    <title lang="zh">丝路微短剧</title>
-  </programme>
-  <programme start="20270102021900 +0800" stop="20270102031600 +0800" channel="55">
-    <title lang="zh">红高粱(26)</title>
-  </programme>
-  <programme start="20270102031600 +0800" stop="20270102040000 +0800" channel="55">
-    <title lang="zh">红高粱(27)</title>
-  </programme>
   <programme start="20270102040000 +0800" stop="20270102041300 +0800" channel="55">
     <title lang="zh">红高粱(27)</title>
   </programme>
@@ -4401,9 +4122,6 @@
   </programme>
   <programme start="20270102221000 +0800" stop="20270103000000 +0800" channel="55">
     <title lang="zh">兵临城下</title>
-  </programme>
-  <programme start="20270102020000 +0800" stop="20270102040000 +0800" channel="59">
-    <title lang="zh">生命树</title>
   </programme>
   <programme start="20270102040000 +0800" stop="20270102050000 +0800" channel="59">
     <title lang="zh">生命树</title>
